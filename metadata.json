@@ -1,0 +1,6 @@
+{
+  "name": "Document Scanner",
+  "description": "Scan documents using your device's camera, auto-detect corners, apply contrast filters, and export to multi-page PDF.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
